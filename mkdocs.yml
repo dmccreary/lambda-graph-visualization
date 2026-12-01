@@ -32,6 +32,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   extra_css:
     - styles/custom.css
   logo: img/logo-192.png
@@ -55,10 +57,11 @@ theme:
     - search.highlight
     - search.share
     - header.autohide
+hooks:
+  - hooks/mkdocs_serve_warning.py
 plugins:
   - search
   - social
-  # - social_override
 markdown_extensions:
   - meta
   - admonition
