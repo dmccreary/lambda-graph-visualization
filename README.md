@@ -6,6 +6,7 @@
 [![GitHub Pages](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://dmccreary.github.io/lambda-graph-visualization/)
 [![Made with MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-1976d2)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for-MkDocs-526cfe)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 
 **Visualizing Functional Computation with Interactive Graph Data Structures**
 
@@ -40,11 +41,13 @@ Visit the live site: **[https://dmccreary.github.io/lambda-graph-visualization/]
 2. **Install MkDocs** (if not already installed)
    ```bash
    pip install mkdocs-material
+   pip install zensical   # also builds with Zensical, the Rust-based successor to MkDocs
    ```
 
 3. **Serve locally**
    ```bash
    mkdocs serve
+   # or: zensical serve
    ```
 
 4. **View in browser**
@@ -61,7 +64,7 @@ Visit the live site: **[https://dmccreary.github.io/lambda-graph-visualization/]
 
 ## 🛠️ Technologies Used
 
-- **Documentation**: MkDocs with Material theme
+- **Documentation**: MkDocs with Material theme (also builds with [Zensical](https://zensical.org), the Rust-based successor to MkDocs from the same team)
 - **Visualizations**: p5.js for interactive graphics
 - **Deployment**: GitHub Pages
 - **Styling**: Custom CSS with responsive design
